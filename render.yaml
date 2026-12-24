@@ -3,17 +3,13 @@ services:
     name: twiggy-genie
     runtime: node
     region: singapore
-    plan: starter # free also works, but it sleeps and loses its data on every restart
+    plan: free
     buildCommand: npm ci --include=dev && npm run build
     startCommand: npm start
     healthCheckPath: /health
-    disk: # delete this block on the free plan
-      name: data
-      mountPath: /var/data
-      sizeGB: 1
     envVars:
       - { key: NODE_VERSION, value: "22" }
       - { key: NODE_ENV, value: production }
-      - { key: DB_PATH, value: /var/data/twiggy.db }
+      - { key: DB_PATH, value: storage/twiggy.db }
       - { key: GEMINI_MODEL, value: gemini-2.5-flash }
       - { key: GEMINI_API_KEY, sync: false }
