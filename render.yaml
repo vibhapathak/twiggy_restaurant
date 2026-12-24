@@ -1,6 +1,6 @@
 services:
   - type: web
-    name: twiggy-genie
+    name: twiggy-genie-vibha
     runtime: node
     region: singapore
     plan: free
