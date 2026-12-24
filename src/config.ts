@@ -17,7 +17,8 @@ export const config = {
     model: process.env.GEMINI_MODEL ?? 'gemini-3.8-flash',
     fallbackModel: process.env.GEMINI_FALLBACK_MODEL ?? '',
     baseUrl: process.env.GEMINI_BASE_URL ?? 'https://generativelanguage.googleapis.com/v1beta',
-    thinkingLevel: process.env.GEMINI_THINKING_LEVEL ?? 'low',
+    //thinkingLevel: process.env.GEMINI_THINKING_LEVEL ?? 'low',
+    thinkingLevel: process.env.GEMINI_THINKING_LEVEL ?? ((process.env.GEMINI_MODEL ?? '').startsWith('gemini-2') ? '' : 'low'),
   },
 
   /** Orders above this need a second, separate confirmation. */
