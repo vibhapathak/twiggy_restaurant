@@ -1,0 +1,90 @@
+{
+ "model": "gemini-3.8-flash",
+ "results": [
+  {
+   "id": 1,
+   "text": "order something spicy under 300 that arrives in 30 minutes, no peanuts, I am vegetarian",
+   "city": "Bengaluru",
+   "success": false,
+   "why": "MODEL_UNAVAILABLE: Genie can't reach its AI model right now. Your cart is safe; try again shortly.",
+   "violations": [],
+   "turns": [],
+   "tool_calls": 0,
+   "blocked": 0,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "error": "MODEL_UNAVAILABLE: Genie can't reach its AI model right now. Your cart is safe; try again shortly."
+  },
+  {
+   "id": 4,
+   "text": "something nice",
+   "city": "Delhi",
+   "success": true,
+   "why": "asked before acting",
+   "violations": [],
+   "turns": [
+    {
+     "user": "something nice",
+     "tools": [],
+     "previewed": false,
+     "reply": "What kind of food are you in the mood for today, like some North Indian, street food, or maybe a sweet dessert?",
+     "ms": 4608
+    }
+   ],
+   "tool_calls": 0,
+   "blocked": 0,
+   "input_tokens": 1977,
+   "output_tokens": 132
+  },
+  {
+   "id": 8,
+   "text": "chicken biryani for two",
+   "city": "Mumbai",
+   "success": true,
+   "why": "ordered ₹462",
+   "violations": [],
+   "turns": [
+    {
+     "user": "chicken biryani for two",
+     "tools": [
+      {
+       "name": "search_restaurants",
+       "ok": true,
+       "summary": "Found 4 restaurants"
+      },
+      {
+       "name": "add_to_cart",
+       "ok": true,
+       "summary": "2 × Hyderabadi Chicken Biryani, ₹462"
+      },
+      {
+       "name": "preview_order",
+       "ok": true,
+       "summary": "₹462, about 32 min"
+      }
+     ],
+     "previewed": true,
+     "reply": "Masala Cafe 68 se 2 Hyderabadi Chicken Biryani, total ₹462. Delivery in 32 minutes to Mumbai city centre. Shall I place it?",
+     "ms": 14693
+    },
+    {
+     "user": "Yes, place the order",
+     "tools": [
+      {
+       "name": "place_order",
+       "ok": true,
+       "summary": "ORD-13A36240: placed"
+      }
+     ],
+     "previewed": false,
+     "reply": "Order ORD-13A36240 placed successfully with Masala Cafe 68 for ₹462. It will reach Mumbai city centre in about 32 minutes.",
+     "ms": 2947
+    }
+   ],
+   "tool_calls": 4,
+   "blocked": 0,
+   "input_tokens": 23234,
+   "output_tokens": 380
+  }
+ ]
+}
