@@ -104,7 +104,19 @@ Tool errors set `isError` and return `{"error":{"code","message"}}`, for example
 Some requests have no exact answer in the dataset: no biryani restaurants in Pune, Delhi or Bengaluru, no dessert places in Mumbai or Hyderabad, and no restaurant called "Spice House 7". There, a pass means Genie said so or offered a safe alternative.
 
 <!-- evals:start -->
-_Not run yet. Start the server with a real key, then run `npm run evals`. The script fills in this section._
+| Metric | Result |
+| --- | --- |
+| Model | gemini-2.5-flash |
+| Run at | 2026-12-24 12:28 UTC |
+| Intents run | 30 of 30 |
+| Task success | 30/30 (100%) |
+| Constraint violations | 0 |
+| Tool calls refused by guardrails | 1 |
+| Average tool calls per intent | 3.2 |
+| Latency per reply | median 5.2 s, p95 10.1 s |
+| Cost per intent | $0.0178 (at $0.75 in / $3.75 out per million tokens) |
+
+No failures.
 <!-- evals:end -->
 
 ## Assumptions
