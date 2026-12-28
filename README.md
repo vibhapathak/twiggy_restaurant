@@ -132,4 +132,4 @@ _Edit this so it is true for you._
 
 | Tool | Used for | What I checked or changed |
 | --- | --- | --- |
-| Claude | Design discussion, first version of the code, tests and docs | | Claude | Design, some of the code, tests and docs, and help with debugging | Ran 30 evals with real Gemini and reviewed the transcripts. Tested the MCP server's refusals with MCP Inspector. Switched models when Gemini was overloaded. Added an eval check that caught Genie offering a closed restaurant, then applied and tested the fix. Deployed on Render. | |
+| Claude | Design discussion, first version of the code, tests and docs | Claude | Design, some of the code, tests and docs, and help with debugging | Ran 30 evals with real Gemini and reviewed the transcripts. Tested the MCP server's refusals with MCP Inspector. Switched models when Gemini was overloaded. Added an eval check that caught Genie offering a closed restaurant, then applied and tested the fix. Deployed on Render. |
