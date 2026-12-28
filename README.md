@@ -2,7 +2,7 @@
 
 Order food by chatting with Genie on the web, or from any AI assistant that speaks MCP. Both use the same eight tools, and the same rules in code protect every order.
 
-- **Live app:** _add your link_
+- **Live app:** https://twiggy-genie-vibha.onrender.com/
 - **MCP endpoint:** `https://<your-app>/mcp`
 - **Design and trade-offs:** [ARCHITECTURE.md](ARCHITECTURE.md)
 
